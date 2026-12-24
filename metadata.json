@@ -1,0 +1,6 @@
+{
+  "name": "دومینو کالا – فروشگاه لوازم خانگی و آشپزخانه",
+  "description": "فروشگاه اینترنتی تخصصی لوازم خانگی و آشپزخانه با دسته‌بندی درختی، جستجوی پیشرفته، سبد خرید، پیگیری سفارش و خروجی استاندارد ترب و سئو.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

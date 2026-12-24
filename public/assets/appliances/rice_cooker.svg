@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="800" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F5F6F8"/>
+      <stop offset="100%" stop-color="#E9ECEF"/>
+    </linearGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#CBD0D6"/>
+      <stop offset="35%" stop-color="#E6E9ED"/>
+      <stop offset="65%" stop-color="#B8BEC6"/>
+      <stop offset="100%" stop-color="#9EA6B0"/>
+    </linearGradient>
+    <linearGradient id="dark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2D333D"/>
+      <stop offset="100%" stop-color="#171B22"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3B424E" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#1F242C" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#111419"/>
+    </linearGradient>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <rect y="238" width="400" height="62" fill="#E4E7EC" opacity="0.5"/>
+  <ellipse cx="200" cy="248" rx="95" ry="11" fill="url(#shadow)"/>
+  
+    <ellipse cx="200" cy="232" rx="84" ry="14" fill="#1F242C"/>
+    <path d="M116 142 C116 96 148 76 200 76 C252 76 284 96 284 142 L276 226 C276 238 124 238 124 226 Z" fill="#FFFFFF" stroke="#CFD4DC" stroke-width="2"/>
+    <path d="M116 142 Q200 162 284 142" fill="none" stroke="#9CA3AF" stroke-width="3"/>
+    <path d="M148 124 Q200 100 252 124" fill="none" stroke="#E2E6EC" stroke-width="4" stroke-linecap="round"/>
+    <rect x="170" y="170" width="60" height="44" rx="8" fill="url(#dark)"/>
+    <rect x="180" y="180" width="40" height="14" rx="3" fill="#0D1117"/>
+    <circle cx="200" cy="204" r="4.5" fill="#D92638"/>
+    <rect x="178" y="68" width="44" height="12" rx="6" fill="url(#steel)"/>
+  
+</svg>

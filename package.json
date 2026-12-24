@@ -1,0 +1,12 @@
+{
+  "name": "dominokala-store",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node server.js",
+    "build": "node --check server.js && node --check server/db.js && node --check server/seed.js && node --check server/seo.js && node --check public/app.js && node --check public/admin.js",
+    "start": "node server.js",
+    "lint": "node --check server.js && node --check server/db.js && node --check server/seed.js && node --check server/seo.js && node --check public/app.js && node --check public/admin.js"
+  }
+}
